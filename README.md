@@ -2,8 +2,6 @@
 
 A small differential expression project in Python. I compare breast cancer primary tumors with non-malignant breast tissue using public RNA-seq data from GEO ([GSE58135](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58135)), and I use PyDESeq2 for the statistics.
 
-I started this as a learning project for bioinformatics. I first tried it in R, but I had trouble installing the Bioconductor packages on my machine, so I moved everything to Python.
-
 ## What the script does
 
 1. Reads the sample information from GEO and splits the samples into `tumor` (ER+ and triple-negative primary tumors) and `normal` (non-malignant breast tissue). The cell lines in the dataset are left out.
